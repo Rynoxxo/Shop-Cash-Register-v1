@@ -17,6 +17,9 @@ while True:
                 name = input("Item name: ").strip()          
                 print("Name is empty")
             while True:
+                #لازم نیست که بزرگ تر از 0 بشه چون که
+                #isdecimal and isdigit 
+                # اعداد منفی را با نتیجه غلط نشان میده(false)
                 text = input(f"{name} Unit price (Toman): ")
                 if text.isdecimal() and int(text) > 0:
                     price = int(text)
