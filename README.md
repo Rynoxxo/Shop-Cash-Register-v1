@@ -2,7 +2,7 @@
 
 ## English
 
-**Small Shop Cash Register - v1** is a college project that demonstrates a simple, interactive console cash register. The program lets a cashier add items, review the current item count and subtotal, print an invoice, or exit without printing one.
+**Small Shop Cash Register** is a college project that demonstrates a simple, interactive console cash register. The program lets a cashier add items, review the current item count and subtotal, print an invoice, or exit without printing one.
 
 ### Project status
 
