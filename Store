@@ -1,8 +1,9 @@
-print("=" * 31)
+print("=" * 40)
 print(" Small Shop Cash Register - v1")
-print("=" * 31)
+print("=" * 40)
 subtotal = 0
 item_count = 0
+name = None
 while True:
     print()
     print("1) Add item")
@@ -18,11 +19,11 @@ while True:
                 if not name:           
                     print("Name is empty")
             while True:
+                text = input(f"{name} Unit price (Toman): ")
                 #لازم نیست که بزرگ تر از 0 بشه چون که
                 #isdecimal and isdigit 
                 # اعداد منفی را با نتیجه غلط نشان میده(false)
-                text = input(f"{name} Unit price (Toman): ")
-                if text.isdecimal() and int(text) > 0:
+                if text.isdecimal() and int != 0:
                     price = int(text)
                     break
                 print("Price must be a positive integer.")
@@ -53,14 +54,14 @@ while True:
                 tax = after_discount * 10 // 100 
                 total = after_discount + tax 
                 print() 
-                print("=" * 31) 
+                print("=" * 40) 
                 print(" INVOICE")
-                print("=" * 31) 
+                print("=" * 40) 
                 print(f"{'Items':<14}: {item_count:>12}") 
                 print(f"{'Subtotal':<14}: {subtotal:>12,} Toman") 
                 print(f"{'Discount':<14}: {discount:>12,} Toman ({percent}%)") 
                 print(f"{'Tax':<14}: {tax:>12,} Toman ({10}%)") 
-                print("-" * 31) 
+                print("-" * 40) 
                 print(f"{'Total to pay':<14}: {total:>12,} Toman") 
                 break
         case "0":
