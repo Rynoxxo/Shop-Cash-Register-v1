@@ -14,8 +14,9 @@ while True:
         case "1": 
             name = None
             while not name:
-                name = input("Item name: ").strip()          
-                print("Name is empty")
+                name = input("Item name: ").strip()
+                if not name:           
+                    print("Name is empty")
             while True:
                 #لازم نیست که بزرگ تر از 0 بشه چون که
                 #isdecimal and isdigit 
